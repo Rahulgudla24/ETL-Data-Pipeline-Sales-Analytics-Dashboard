@@ -1,0 +1,20 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.xls
+*.xlsx
+*.csv
+# Logs / OS / IDE
+*.log
+.DS_Store
+.vscode/
+.idea/
